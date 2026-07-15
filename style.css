@@ -1,0 +1,16 @@
+body{background:grey;}
+#tableArea {
+    display: grid;
+    grid-template-columns: repeat(10,60px);
+    gap: 5px;
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    cursor: pointer;
+}
